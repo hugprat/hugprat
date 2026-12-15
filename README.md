@@ -10,7 +10,7 @@ I build and operate hybrid AI systems combining local GPU clusters (Blackwell DG
 
 * **[Nuzic](https://nuzic.org) & [PlayNuzic](https://playnuzic.com)** — Full-stack web applications, interactive music-theory platform, and backend APIs built in production with **Cursor + Grok**.
 * **Domain-Specific Qwen LoRA (with Grok)** — Currently curating Chain-of-Thought training data and domain reasoning workflows with **Grok** to fine-tune a specialized **Qwen LoRA** model for Nuzic's music-theory system.
-* **Julivert *(launching soon)*** — Open-weight Catalan LLM family (`Qwen4-35B-A3B` MoE) with auditable 13-gram decontamination, `CLAM` / `CatalanBench` evaluation, and FP8/NVFP4 serving.
+* **[Julivert](https://github.com/hugprat/julivert)** *(Public · [julivert.file.cat](https://julivert.file.cat))* — Open-weight Catalan LLM (`Qwen4-35B-A3B` MoE) with auditable 13-gram decontamination, `CLAM` / `CatalanBench` / `banc-oralitat` / `eval250` evaluation, and FP8/BF16 serving.
 
 ---
 
